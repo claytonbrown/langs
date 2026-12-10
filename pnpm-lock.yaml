@@ -64,7 +64,7 @@ importers:
         version: 0.0.9
       tree-sitter-bicep:
         specifier: 1.1.0
-        version: 1.1.0
+        version: 1.1.0(tree-sitter@0.22.4)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -80,7 +80,7 @@ importers:
         version: 0.0.9
       tree-sitter-c:
         specifier: 0.24.1
-        version: 0.24.1
+        version: 0.24.1(tree-sitter@0.22.4)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -320,7 +320,7 @@ importers:
         version: 0.0.9
       '@tree-sitter-grammars/tree-sitter-lua':
         specifier: 0.4.1
-        version: 0.4.1
+        version: 0.4.1(tree-sitter@0.22.4)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -355,7 +355,7 @@ importers:
         version: 0.26.7
       tree-sitter-php:
         specifier: 0.24.2
-        version: 0.24.2
+        version: 0.24.2(tree-sitter@0.22.4)
 
   packages/python:
     dependencies:
@@ -403,7 +403,7 @@ importers:
         version: 0.26.7
       tree-sitter-rust:
         specifier: 0.23.2
-        version: 0.23.2
+        version: 0.23.2(tree-sitter@0.22.4)
 
   packages/scala:
     dependencies:
@@ -451,7 +451,7 @@ importers:
         version: 0.26.7
       tree-sitter-swift:
         specifier: 0.7.1
-        version: 0.7.1(tree-sitter@0.21.1)
+        version: 0.7.1(tree-sitter@0.22.4)
 
   packages/toml:
     dependencies:
@@ -464,7 +464,7 @@ importers:
         version: link:../../scripts/nursery
       '@tree-sitter-grammars/tree-sitter-toml':
         specifier: 0.7.0
-        version: 0.7.0
+        version: 0.7.0(tree-sitter@0.22.4)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -512,7 +512,7 @@ importers:
         version: 0.0.9
       '@tree-sitter-grammars/tree-sitter-yaml':
         specifier: 0.7.1
-        version: 0.7.1
+        version: 0.7.1(tree-sitter@0.22.4)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -1037,8 +1037,8 @@ packages:
   chardet@2.1.1:
     resolution: {integrity: sha512-PsezH1rqdV9VvyNhxxOW32/d75r01NY7TQCmOqomRo15ZSOKbpTFVsfjghxo6JloQUCGnH4k1LGu0R4yCLlWQQ==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   detect-indent@6.1.0:
@@ -1139,12 +1139,12 @@ packages:
   isexe@2.0.0:
     resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
 
-  js-yaml@3.14.2:
-    resolution: {integrity: sha512-PMSmkqxr106Xa156c2M265Z+FTrPl+oxd/rgOQy2tijQeK5TxQ43psO1ZCwhVOSdnn+RzkzlRz/eY4BgJBYVpg==}
+  js-yaml@3.15.3:
+    resolution: {integrity: sha512-QsPdBRWuIiRWy9ig+QjZEKaDTc89F1q8fvfiT2ZKPEm0iZbIxsL3zeivFQY0qyGNIartbFz2UEm8RGgMU5mVBQ==}
     hasBin: true
 
-  js-yaml@4.1.1:
-    resolution: {integrity: sha512-qQKT4zQxXl8lLwBtHMWwaTcGfFOZviOJet3Oy/xmGk2gZH677CJM9EvtfdSkgWcATZhj/55JZ0rmy3myCT5lsA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   jsonfile@4.0.0:
@@ -1566,6 +1566,9 @@ packages:
   tree-sitter@0.21.1:
     resolution: {integrity: sha512-7dxoA6kYvtgWw80265MyqJlkRl4yawIjO7S5MigytjELkX43fV2WsAXzsNfO7sBpPPCF5Gp0+XzHk0DwLCq3xQ==}
 
+  tree-sitter@0.22.4:
+    resolution: {integrity: sha512-usbHZP9/oxNsUY65MQUsduGRqDHQOou1cagUSwjhoSYAmSahjQDAVsh9s+SlZkn8X8+O1FULRGwHu7AFP3kjzg==}
+
   typescript@5.9.3:
     resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
     engines: {node: '>=14.17'}
@@ -1779,7 +1782,7 @@ snapshots:
   '@changesets/parse@0.4.3':
     dependencies:
       '@changesets/types': 6.1.0
-      js-yaml: 4.1.1
+      js-yaml: 4.3.3
 
   '@changesets/pre@2.0.2':
     dependencies:
@@ -1945,10 +1948,12 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.67.0':
     optional: true
 
-  '@tree-sitter-grammars/tree-sitter-lua@0.4.1':
+  '@tree-sitter-grammars/tree-sitter-lua@0.4.1(tree-sitter@0.22.4)':
     dependencies:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      tree-sitter: 0.22.4
 
   '@tree-sitter-grammars/tree-sitter-markdown@0.3.2(tree-sitter@0.21.1)':
     dependencies:
@@ -1956,15 +1961,19 @@ snapshots:
       node-gyp-build: 4.8.4
       tree-sitter: 0.21.1
 
-  '@tree-sitter-grammars/tree-sitter-toml@0.7.0':
+  '@tree-sitter-grammars/tree-sitter-toml@0.7.0(tree-sitter@0.22.4)':
     dependencies:
       node-addon-api: 8.3.0
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      tree-sitter: 0.22.4
 
-  '@tree-sitter-grammars/tree-sitter-yaml@0.7.1':
+  '@tree-sitter-grammars/tree-sitter-yaml@0.7.1(tree-sitter@0.22.4)':
     dependencies:
       node-addon-api: 8.3.1
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      tree-sitter: 0.22.4
 
   '@types/node@12.20.55': {}
 
@@ -1999,7 +2008,7 @@ snapshots:
 
   chardet@2.1.1: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -2108,12 +2117,12 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  js-yaml@3.14.2:
+  js-yaml@3.15.3:
     dependencies:
       argparse: 1.0.10
       esprima: 4.0.1
 
-  js-yaml@4.1.1:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -2222,7 +2231,7 @@ snapshots:
   read-yaml-file@1.1.0:
     dependencies:
       graceful-fs: 4.2.11
-      js-yaml: 3.14.2
+      js-yaml: 3.15.3
       pify: 4.0.1
       strip-bom: 3.0.0
 
@@ -2252,7 +2261,7 @@ snapshots:
 
   spawndamnit@3.0.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   sprintf-js@1.0.3: {}
@@ -2281,10 +2290,12 @@ snapshots:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
 
-  tree-sitter-bicep@1.1.0:
+  tree-sitter-bicep@1.1.0(tree-sitter@0.22.4):
     dependencies:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      tree-sitter: 0.22.4
 
   tree-sitter-c-sharp@0.23.1(tree-sitter@0.21.1):
     dependencies:
@@ -2298,10 +2309,12 @@ snapshots:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
 
-  tree-sitter-c@0.24.1:
+  tree-sitter-c@0.24.1(tree-sitter@0.22.4):
     dependencies:
       node-addon-api: 8.3.1
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      tree-sitter: 0.22.4
 
   tree-sitter-cli@0.23.2: {}
 
@@ -2391,10 +2404,12 @@ snapshots:
       node-gyp-build: 4.8.4
       tree-sitter: 0.21.1
 
-  tree-sitter-php@0.24.2:
+  tree-sitter-php@0.24.2(tree-sitter@0.22.4):
     dependencies:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      tree-sitter: 0.22.4
 
   tree-sitter-python@0.25.0:
     dependencies:
@@ -2408,10 +2423,12 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.21.1
 
-  tree-sitter-rust@0.23.2:
+  tree-sitter-rust@0.23.2(tree-sitter@0.22.4):
     dependencies:
       node-addon-api: 8.3.1
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      tree-sitter: 0.22.4
 
   tree-sitter-scala@0.24.0(tree-sitter@0.21.1):
     dependencies:
@@ -2420,11 +2437,11 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.21.1
 
-  tree-sitter-swift@0.7.1(tree-sitter@0.21.1):
+  tree-sitter-swift@0.7.1(tree-sitter@0.22.4):
     dependencies:
       node-addon-api: 8.3.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.21.1
+      tree-sitter: 0.22.4
       tree-sitter-cli: 0.23.2
       which: 2.0.2
 
@@ -2437,6 +2454,11 @@ snapshots:
       tree-sitter: 0.21.1
 
   tree-sitter@0.21.1:
+    dependencies:
+      node-addon-api: 8.6.0
+      node-gyp-build: 4.8.4
+
+  tree-sitter@0.22.4:
     dependencies:
       node-addon-api: 8.6.0
       node-gyp-build: 4.8.4
